@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Gizli bilgiler (projede yok; yanlışlıkla eklenmesin)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Büyük model dosyaları: LoRA adaptörleri (~85 MB) ve GGUF.
+# Not defteri bunları yeniden üretir; paylaşmak için Hugging Face Hub daha uygun.
+duello_lora/
+lora_cikti/
+duello_gguf/
+*.gguf
+*.safetensors
+
+# Colab'dan inen arşivler
+*.zip

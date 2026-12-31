@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IadeKarari",
+  "description": "Modelin her müşteri mesajı için döndürmesi gereken tek JSON nesnesi.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["karar", "geri_odeme_yuzdesi", "kargo_ucreti", "dayanak_maddeler", "musteriye_yanit"],
+  "properties": {
+    "karar": {
+      "enum": ["iade_onay", "degisim_onay", "red", "temsilciye_aktar"]
+    },
+    "geri_odeme_yuzdesi": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "kargo_ucreti": {
+      "enum": ["magaza", "musteri", "uygulanmaz"]
+    },
+    "dayanak_maddeler": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^M(1[0-4]|[1-9])$" }
+    },
+    "musteriye_yanit": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 800
+    }
+  }
+}

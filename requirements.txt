@@ -1,0 +1,8 @@
+# Yerel koşu (Ollama ile prompt / RAG / GGUF'a çevrilmiş LoRA)
+numpy==2.4.3
+requests==2.33.1
+jsonschema==4.26.0
+nbformat==5.10.4      # yalnızca notebook_olustur.py için
+# İsteğe bağlı: FAISS vektör deposu. Kurulu değilse aynı sonucu numpy ile hesaplar.
+# faiss-cpu==1.16.1
+# Colab paketleri not defterinin ilk hücresinde sabit sürümlerle kurulur.
